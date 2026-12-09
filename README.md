@@ -192,7 +192,7 @@ PyDataGlobal2026/
 ├── 06 - Budgets and Tracing.ipynb        # Budget, trace and the orchestrator
 ├── harness.py                            # Everything the notebooks build, importable
 ├── slides/
-│   └── From Loop to Harness.pptx         # The session's slide deck
+│   └── From Loop to Harness.pdf          # The session's slide deck
 ├── data/                                 # Logos and author photo
 ├── outputs/
 │   └── trace.jsonl                       # Event log written by notebook 6
